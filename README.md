@@ -1,2 +1,2 @@
-# Spice-garden
+# Spicegarden
 Machine Learning spicegarden
